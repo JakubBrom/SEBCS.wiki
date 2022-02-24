@@ -1,0 +1,4 @@
+Welcome to the SEBCS wiki!
+==========================
+
+Some text here
